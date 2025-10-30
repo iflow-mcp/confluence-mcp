@@ -1,5 +1,5 @@
 {
-  "name": "confluence-mcp",
+  "name": "@iflow-mcp/confluence-mcp",
   "version": "1.0.0",
   "description": "Confluence MCP Server",
   "module": "index.ts",
@@ -20,6 +20,9 @@
   ],
   "author": "Dimosthenis Kaponis",
   "license": "MIT",
+  "bin": {
+    "confluence-mcp": "./dist/index.js"
+  },
   "devDependencies": {
     "@types/bun": "^1.2.18",
     "@types/node": "^24.1.0",
